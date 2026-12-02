@@ -1,0 +1,29 @@
+- key: dunaev
+  type: book
+  authors: [Дунаев Петр Феодосьевич, Леликов О. П.]
+  title: Конструирование узлов и деталей машин
+  kind: учебное пособие
+  edition: 12-е изд.
+  city: Москва
+  publisher: Академия
+  year: 2009
+  pages: 496
+- type: article
+  authors: [Гуреев В. Н., Мазов Н. А.]
+  title: Использование библиометрии для оценки значимости журналов
+  journal: Научно-техническая информация. Сер. 1
+  year: 2015
+  issue: 2
+  pages_range: 8-19
+- type: web
+  title: Blender 4.2 Reference Manual
+  site: Blender Foundation
+  url: https://docs.blender.org/manual/en/4.2/
+  access_date: 15.10.2026
+- type: book
+  authors: [Иванов И. И., Петров П. П., Сидоров С. С., Кузнецов К. К., Смирнов А. А.]
+  title: Основы проектирования
+  city: Санкт-Петербург
+  publisher: Питер
+  year: 2021
+  pages: 288

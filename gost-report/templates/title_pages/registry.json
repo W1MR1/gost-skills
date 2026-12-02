@@ -1,0 +1,18 @@
+{
+  "madi_lab": {
+    "file": "madi_lab.docx",
+    "university": "МАДИ",
+    "work": "лабораторная",
+    "fields": [
+      "department",
+      "work_label",
+      "discipline",
+      "student",
+      "group",
+      "teacher_position",
+      "teacher",
+      "year"
+    ],
+    "notes": "Титул МАДИ по образцу кафедры АСУ. Название кафедры и дисциплины в шаблоне уже в кавычках «» - в полях их не писать. work_label - строка над дисциплиной, например «Отчёт по лабораторной работе № 2 по дисциплине»."
+  }
+}
